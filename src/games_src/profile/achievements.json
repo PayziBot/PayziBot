@@ -283,5 +283,35 @@
         "created": "24.06.2026",
         "badge": "🥲",
         "id": 18
+    },
+    {
+        "translatable": {
+            "ru": {
+                "title": "Засыпь меня снегом",
+                "description": "Воспользуйтесь ботом в зимнее время года"
+            },
+            "en": {
+                "title": "Snow me",
+                "description": "Use the bot during the winter season"
+            }
+        },
+        "created": "28.11.2026",
+        "badge": "☃️",
+        "id": 19
+    },
+    {
+        "translatable": {
+            "ru": {
+                "title": "Привет, 2027-й",
+                "description": "К концу подходит 2026-й - время встретить новый год!"
+            },
+            "en": {
+                "title": "Hello, 2027",
+                "description": "2026 is drawing to a close—time to welcome the new year!"
+            }
+        },
+        "created": "28.11.2026",
+        "badge": "🎇",
+        "id": 20
     }
 ]
